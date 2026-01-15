@@ -1,73 +1,36 @@
-# Welcome to your Lovable project
+# PulseWork Health: Gamified Enterprise Wellness Ecosystem
 
-## Project info
+## Project Overview
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+This repository contains the Minimum Viable Product (MVP) for PulseWork Health. It is an interactive, gamified platform designed to drive employee engagement in corporate health initiatives through real-time rewards and community competition.
 
-## How can I edit this code?
+## Core Features
 
-There are several ways of editing your application.
+- **Real-time Leaderboards**: Dynamic ranking systems updated instantly via persistent data streams.
+- **Team Challenges**: Scalable architecture supporting thousands of concurrent users in collaborative health goals.
+- **Wearable Integration**: Seamless API synchronization with fitness trackers and health devices.
+- **Enterprise-Grade Security**: Full implementation of SSO (Single Sign-On) and RBAC (Role-Based Access Control) for corporate data protection.
 
-**Use Lovable**
+## Technical Stack
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+- **Frontend**: React.js (High-performance, modular UI components)
+- **Backend**: Node.js (Scalable event-driven architecture)
+- **Database**: Firebase Real-time Database for instant synchronization across devices
+- **Infrastructure**: AWS Cloud (VPC, CloudWatch) ensuring high availability and observability
 
-Changes made via Lovable will be committed automatically to this repo.
+## The Way We Work
 
-**Use your preferred IDE**
+- **Iterative Prototyping**: Rapid deployment of engagement loops to validate habit-forming mechanics in 6 weeks.
+- **Scalable Engineering**: Building a cloud-native foundation that allows a seamless transition from MVP to full enterprise deployment.
+- **Observability**: Integrated monitoring to track user behavior and platform performance in real-time.
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## Getting Started
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+```bash
+npm install
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+## License
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Proprietary - PulseWork Health © 2026
